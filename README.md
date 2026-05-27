@@ -1,7 +1,5 @@
 # SysInfo : Track system Informations
 
-<span style="color: red;">**Aviso**</span>: Una versión en español del script SysInfo, que se llama [SysInfo-es.sh](https://github.com/ciscoAnass/SysInfo/blob/main/SysInfo-es.sh).
-
 - This script gathers various system information such as disk usage, RAM usage, processes, IP addresses, last login details, SSH login information, and currently logged-in users.
 
 <img src="/img/output.png" alt="logo"></img>
@@ -94,9 +92,7 @@ Last Login :            <lastlog>
 Logged Users :           <LoggedUsers>
 ```
 
-## Contributing
 
-- Contributions are welcome! Feel free to fork the repository and submit pull requests.
 
 
 
