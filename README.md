@@ -26,7 +26,7 @@ sudo apt-get update
 #### Clone the repository:
 
 ```bash
- git clone https://github.com/ciscoAnass/SysInfo.git
+ git clone https://github.com/NawadeepKhatri123/SysInfo.git
  cd SysInfo
 ```
 
